@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "cloud-notepad",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "kv_namespaces": [
+    {
+      "binding": "NOTES",
+      "id": "710259ffca464314a885b0d55694f1f7"
+    }
+  ]
+}
